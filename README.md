@@ -1,1 +1,12 @@
-# pomodoro-productivity-app
+# Pomodoro Productivity App
+
+A simple application for managing work sessions.
+
+## Features
+- Set work timers
+- Set break timers
+- Track work sessions
+- Manage study time
+
+## Purpose
+To improve productivity through time management.
