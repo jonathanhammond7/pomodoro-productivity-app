@@ -10,3 +10,5 @@ A simple application for managing work sessions.
 
 ## Purpose
 To improve productivity through time management.
+## Usage
+Use work and break sessions to organize your daily productivity routine.
