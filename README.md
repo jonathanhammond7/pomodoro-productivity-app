@@ -14,3 +14,6 @@ To improve productivity through time management.
 Use work and break sessions to organize your daily productivity routine.
 ## Project Goals
 Promote productivity through structured work and break sessions.
+## Key Benefits
+- Structured work intervals
+- Balanced break schedules
