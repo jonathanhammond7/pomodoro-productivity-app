@@ -17,3 +17,5 @@ Promote productivity through structured work and break sessions.
 ## Key Benefits
 - Structured work intervals
 - Balanced break schedules
+## Future Improvements
+- Add customizable work and break intervals.
