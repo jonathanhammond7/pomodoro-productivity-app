@@ -19,3 +19,5 @@ Promote productivity through structured work and break sessions.
 - Balanced break schedules
 ## Future Improvements
 - Add customizable work and break intervals.
+## Usage Tips
+Maintain a balance between work sessions and breaks.
