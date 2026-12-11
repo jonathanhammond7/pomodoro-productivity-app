@@ -21,3 +21,5 @@ Promote productivity through structured work and break sessions.
 - Add customizable work and break intervals.
 ## Usage Tips
 Maintain a balance between work sessions and breaks.
+## Maintenance Notes
+Check work and break session transitions.
